@@ -1,0 +1,54 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <header>
+        <h1>Product Store</h1>
+        <p>Find the right product for you</p>
+    </header>
+ 
+    <main class="container">
+        <aside class="filters">
+            <h2>Filters</h2>
+ 
+            <label for="category">Category</label>
+            <select id="category">
+                <option value="all">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="fashion">Fashion</option>
+                <option value="accessories">Accessories</option>
+            </select>
+ 
+            <label for="max-price">Maximum Price: ₹<span id="price-value">50000</span></label>
+            <input type="range" id="max-price" min="500" max="50000" step="500" value="50000">
+ 
+            <label for="sort">Sort By</label>
+            <select id="sort">
+                <option value="default">Default</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+ 
+            <button id="reset">Reset Filters</button>
+        </aside>
+ 
+        <section class="products-section">
+            <h2>Our Products</h2>
+            <p id="result-count"></p>
+            <div id="product-list" class="products"></div>
+            <p id="no-products" class="hidden">No products found.</p>
+        </section>
+    </main>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
+ 
